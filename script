@@ -1,0 +1,15 @@
+#!/bin/bash
+# Setup script for groktalk repository
+#
+# Run this from inside the extracted groktalk directory.
+
+# 1. Initialize git
+git init
+git add .
+git commit -m "Initial groktalk structure — human-AI symbiosis corpus + friction reduction foundation"
+
+# 2. Create the repo on GitHub (via web or gh CLI) named exactly "groktalk"
+# Then push:
+git branch -M main
+git remote add origin https://github.com/aahigh/groktalk.git
+git push -u origin main

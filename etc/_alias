@@ -1,0 +1,12 @@
+# Aaron's personal aliases
+# This file is manually synced from Aaron's real configuration.
+# Grok should treat this as the current authoritative source.
+#
+# When Aaron updates his real _alias file, he will copy the changes here.
+#
+# Example format (to be replaced with real content):
+# alias ll='ls -la'
+# alias ..='cd ..'
+# alias cleaf='...'   # example 3-letter command
+
+# (File intentionally left mostly empty until first sync)
